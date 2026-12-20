@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Self Control Installer</string>
+    <string name="status_installed">Self Control is installed.</string>
+    <string name="status_not_installed">Self Control is not installed. Please install the APK first.</string>
+    <string name="btn_open_app_info">Open Self Control App Info</string>
+    <string name="btn_accessibility_settings">Open Accessibility Settings</string>
+    <string name="btn_device_admin_settings">Open Device Admin Settings</string>
+    <string name="instructions_title">APK Handoff Instructions</string>
+    <string name="instructions_body">1. Download the Self Control APK from Telegram or another source.\n2. Save it to your device (e.g., Downloads folder).\n3. Open the APK from the Files or Downloads app – not from the Telegram preview.\n4. If Play Protect blocks the installation, temporarily pause Play Protect scanning, install the APK, then re-enable Play Protect.\n5. After installation, use the buttons above to open App Info (to allow restricted settings), Accessibility Settings, and Device Admin Settings.\n\nNote: This installer does not bypass Android security. You must manually enable Accessibility and Device Admin permissions for Self Control.</string>
+    <string name="contact_label">Contact: @YOUR_TELEGRAM_USERNAME</string>
+    <string name="keys_note">Note: Master Key (4829) and Turn-Off Key (2948) are used inside Self Control. This installer does not use them.</string>
+</resources>
